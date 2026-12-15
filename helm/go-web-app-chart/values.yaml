@@ -8,7 +8,7 @@ image:
   repository: deepa055/go-web-app
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "49275762186"
+  tag: "49472719393"
 
 ingress:
   enabled: false
